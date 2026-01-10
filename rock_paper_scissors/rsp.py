@@ -34,7 +34,7 @@ while True:
 print("==========================================")
 print(f"Your total win is {user_wins}")
 print(f"Computer total win is {computer_win}")
-print("==========================================")
+print("==========================================") 
 print("Goodbye!")
 
 
